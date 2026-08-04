@@ -3,7 +3,7 @@ using System.Text;
 using Microsoft.Web.WebView2.Core;
 using Microsoft.Web.WebView2.WinForms;
 
-namespace CookieMetadataBrowser;
+namespace CookiePicker;
 
 internal static class Program
 {
@@ -51,7 +51,7 @@ internal sealed class MainForm : Form
 
     public MainForm()
     {
-        Text = "Cookie メタデータ ブラウザ";
+        Text = "Cookie Picker";
         MinimumSize = new Size(1040, 680);
         Size = new Size(1320, 880);
         StartPosition = FormStartPosition.CenterScreen;
